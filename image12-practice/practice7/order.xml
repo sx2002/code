@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<root name='ipsSosApp'>
+    <input>
+        <imageData>
+            <data>test.dat</data>
+        </imageData>
+    </input>
+    <output>
+        <image>test.tif</image>
+    </output>
+</root>

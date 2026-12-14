@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<root>
+    <input>
+        <imageData>
+            <data>test.tif</data>
+        </imageData>
+    </input>
+    <output>
+        <binaryData>
+            <data>test.dat</data>
+        </binaryData>
+    </output>
+</root>
